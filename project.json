@@ -1,6 +1,10 @@
 {
-  "input": "src",
+  "name": "L4 跨表关联×数据库设计",
+  "description": "实操《活动报名表单》设计，进一步去除数据冗余！",
+  "version": "0.0.1",
   "main": "main",
+  "input": "src",
+  "output": "out",
   "schema": {
     "url": "https://cleword.cn/modelling/surfer/schema"
   },
@@ -8,8 +12,5 @@
     "name": "Surfer",
     "url": "https://cleword.cn/client/surfer/#/system"
   },
-  "version": "0.0.1",
-  "output": "out",
-  "name": "L4 跨表关联与数据库设计",
-  "description": ""
+  "cover": "https://static.cleword.cn/uploads/e582cfb7/eULZ9j5BbDx6CQ5jQUNSR.webp.png"
 }
