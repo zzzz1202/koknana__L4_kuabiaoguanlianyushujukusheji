@@ -269,6 +269,7 @@ $schema: Dialog
     - Survey:
         title: Q：《活动报名问卷》该如何创建？
         type: radio
+
         options:
           - A. 基于《会员信息库》的新视图，来创建《活动报名问卷》
           - B. 基于新创建的表，创建《活动报名问卷》
