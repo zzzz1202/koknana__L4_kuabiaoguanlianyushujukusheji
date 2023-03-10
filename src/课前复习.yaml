@@ -1,0 +1,52 @@
+$schema: Dialog
+
+对话:
+  标题: 课前检测
+     
+  人物列表:
+    - 姓名: 毛毛 
+      地址: https://static.cleword.cn/uploads/e9937b29/7lF_laun5RonFfosfZH6K.png
+
+  内容:
+    
+    - 发言:
+        谁: 毛毛
+        说:
+        - 请你完成下面三道课前复习题。
+
+    - Survey:
+        type: radio
+        title: 课前复习1
+              Q：下列哪个选项是正确的？
+        options:
+          - A. 在视图中更改其中单元格，另一个视图中相应单元格的数据不会随之更改
+          - B. 在同张数据表中，各视图是相互协同的，不同的只是筛选分组排序的形式
+        answer:
+          - B. 在同张数据表中，各视图是相互协同的，不同的只是筛选分组排序的形式
+
+    - Survey:
+        type: radio
+        title: 课前复习2
+              Q：调整《活动一览表》仅显示"活动类型""主题""计划开始时间""计划结束时间"。请把该操作翻译成SQL语句。
+        options:
+          - A.  SELECT 活动类型,主题,计划开始时间,计划结束时间 FROM 活动一览表;
+          - B.  SELECT 活动一览表 FROM 活动类型,主题,计划开始时间,计划结束时间;  
+        answer:
+          - A.  SELECT 活动类型,主题,计划开始时间,计划结束时间 FROM 活动一览表;
+
+    - Survey:
+        type: radio
+        title: 课前复习3
+              Q：在《活动一览表》中，筛选"活动类型" = 配音大赛。请把该操作翻译成SQL语句。
+        options:
+          - A. SELECT * FROM 活动类型 = "日语角" WHERE 活动一览表;
+          - B. SELECT * FROM 活动一览表 WHERE 活动类型 = "日语角";
+          - C. SELECT 活动类型 = "日语角" FROM 活动一览表 WHERE *;
+          - D. SELECT 活动一览表 FROM * WHERE 活动类型 = "日语角";  
+        answer:
+          - B. SELECT * FROM 活动一览表 WHERE 活动类型 = "日语角";
+
+    - Utterance:
+        name: 毛毛
+        messages:
+          - 课前复习完成！！！                    
