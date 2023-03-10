@@ -348,6 +348,14 @@ $schema: Dialog
           vika:
             表格标识: shrVlmxw68XC0X20hjyBC
 
+    - 发言:
+        谁: 毛毛
+        说:
+          - “本馆正持续更新。后续将发布Access/SQL等类比学习部分。敬请期待！”
+
+    - 撒花: 
+    - 结束: 
+    - 完课: 
     
           
 
