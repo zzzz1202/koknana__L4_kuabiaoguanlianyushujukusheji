@@ -1,7 +1,7 @@
 {
   "name": "L4 跨表关联×数据库设计",
   "description": "实操《活动报名表单》设计，进一步去除数据冗余！",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "main": "main",
   "input": "src",
   "output": "out",
